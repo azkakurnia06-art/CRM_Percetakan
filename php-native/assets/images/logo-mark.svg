@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none">
+  <defs>
+    <linearGradient id="mc-bg" x1="4" y1="2" x2="44" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#312e81"/>
+    </linearGradient>
+    <linearGradient id="mc-rim" x1="2" y1="2" x2="46" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#c7d2fe" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="mc-f1" x1="10" y1="12" x2="38" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="mc-f2" x1="10" y1="24" x2="38" y2="38" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="url(#mc-bg)" stroke="url(#mc-rim)" stroke-width="1.2"/>
+  <!-- Back folded CMYK press ribbon -->
+  <path d="M11 31.5C15.5 23.5 22.5 23 27 28.5C30 32.2 34 32 37.5 27.5V33.5C33.5 38 28.5 38.2 24.5 33.8C20.5 29.4 15.5 29.8 11 36.5V31.5Z" fill="url(#mc-f2)"/>
+  <!-- Front crisp origami paper wave -->
+  <path d="M10.5 21.5C15 13 22.5 12.5 27.5 18.2C30.8 22 34.5 21.8 37.5 17.5V23.8C33.8 28.5 28.5 28.5 24.5 24C20.2 19.2 15 19.8 10.5 27V21.5Z" fill="url(#mc-f1)"/>
+</svg>
